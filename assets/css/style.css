@@ -267,7 +267,7 @@ html{
     align-content: center;
     align-items: center;
     gap: 10px;
-    animation: floatCard 3s ease-in-out infinite 1s;
+    animation: floatCard 1s ease-in-out infinite 1s;
 }
 .customer-card h3{
     font-size: 1rem;
@@ -1633,11 +1633,11 @@ margin-top: 80px;
     position: relative;
     width: 100%;
     margin: 0 auto;
-    margin-left: -10px;
+    margin-left: -15px;
 
 }
 .why-us-img::after{
-    width: 350px;
+    width: 250px;
     height: 250px;
    left: 30px;
 }
@@ -1714,4 +1714,25 @@ margin-top: 80px;
     grid-template-columns: 1fr;
 }
 
+}
+
+@media (max-width: 400px) {
+    .why-us-img{
+    position: relative;
+    width: 100%;
+    margin: 0 auto;
+    margin-left: -15px;
+
+}
+.why-us-img::after{
+    width: 310px;
+    height: 200px;
+   left: 20px;
+}
+.case-study-grid-content h4{
+    font-size: .8rem;
+}
+.case-study-grid-content p{
+    font-size: .7rem;
+}
 }
