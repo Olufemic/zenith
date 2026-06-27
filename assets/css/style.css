@@ -1577,6 +1577,24 @@ font-size: 3rem;
 .blog-grid-wrap{
     grid-template-columns: 1fr;
 }
+/* footer */
+.footer-content-wrap{
+    flex-wrap: wrap;
+    gap:40px;
+}
+
+.footer-content1-wrap,
+.footer-content2-wrap,
+.footer-content3-wrap,
+.footer-content4-wrap{
+    width:48%;
+}
+
+.copywright{
+    flex-direction:column;
+    gap:10px;
+    text-align:center;
+}
 
 
 }
@@ -1832,6 +1850,32 @@ margin-top: 80px;
 
 .blog-grid-wrap{
     grid-template-columns: 1fr;
+}
+/* footer */
+.footer-content-wrap{
+    flex-direction:column;
+}
+
+.footer-content1-wrap,
+.footer-content2-wrap,
+.footer-content3-wrap,
+.footer-content4-wrap{
+    width:100%;
+}
+
+.footer-newsletter input,
+.footer-newsletter button{
+    width:100%;
+}
+
+.footer-socials{
+    justify-content:flex-start;
+}
+
+.copywright{
+    flex-direction:column;
+    text-align:center;
+    gap:15px;
 }
 
 }
